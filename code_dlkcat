@@ -1,0 +1,14 @@
+
+
+(dlkcat) li@li-ThinkStation-P3-Tower-Gen-2:~/DLKcat-master/DeeplearningApproach/Code/example$ python prediction_for_input.py legumain_dlkcat_input.tsv 
+legumain_dlkcat_input.tsv
+/home/li/miniconda3/envs/dlkcat01/lib/python3.7/site-packages/torch/cuda/__init__.py:155: UserWarning: 
+NVIDIA GeForce RTX 5090 D v2 with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_37 sm_50 sm_60 sm_70 sm_75 sm_80 sm_86.
+If you want to use the NVIDIA GeForce RTX 5090 D v2 GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(incompatible_device_warn.format(device_name, capability, " ".join(arch_list), device_name))
+It's time to start the prediction!
+-----------------------------------
+Prediction Done!
+
